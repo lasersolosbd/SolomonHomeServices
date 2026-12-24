@@ -1,6 +1,11 @@
-"use client";
 
 import { Shield, ChevronRight } from "lucide-react";
+
+export const metadata = {
+  title: "Privacy Policy",
+  description: "How Solomon Home Services collects, uses and protects your information, including text message opt-in data.",
+  alternates: { canonical: "/privacy" },
+};
 
 export default function PrivacyPolicy() {
   const lastUpdated = new Date().toLocaleDateString("en-US", {
@@ -105,9 +110,11 @@ export default function PrivacyPolicy() {
             </p>
             <p className="text-stone-700 text-sm leading-relaxed">
               No mobile information will be shared with third parties/affiliates
-              for marketing/promotional purposes. All the above categories
-              exclude text messaging originator opt-in data and consent; this
-              information will not be shared with any third parties.
+              for marketing/promotional purposes. Information sharing to
+              subcontractors in support services, such as customer service, is
+              permitted. All other use case categories exclude text messaging
+              originator opt-in data and consent; this information will not be
+              shared with any third parties.
             </p>
           </div>
           <p>

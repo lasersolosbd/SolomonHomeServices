@@ -24,7 +24,7 @@ export default function Navbar() {
   const navLinks = [
     { href: "/", label: "Home" },
     { href: "/#strategy", label: "Strategy" },
-    { href: "/#about", label: "About" },
+    { href: "/#about", label: "About" }, { href: "/parkes-at-stonebridge", label: "Parkes Sellers" },
     { href: "/#contact", label: "Contact" },
   ];
 

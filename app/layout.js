@@ -20,16 +20,22 @@ const dmSans = DM_Sans({
 });
 
 export const metadata = {
-  title: "Mark Solomon | Real Estate Expert | Colorado Front Range",
+  metadataBase: new URL("https://www.solomonhomeservices.com"),
+  title: {
+    default: "Mark Solomon, REALTOR® | Longmont & Colorado Front Range Real Estate",
+    template: "%s | Mark Solomon, REALTOR®",
+  },
   description:
-    "Mark Solomon is a Real Estate Broker with over 20 years of experience serving the Colorado Front Range. Expect tactical strategy, relentless negotiation, and a clear path home.",
-  keywords:
-    "Colorado Real Estate, Front Range Realtor, Mark Solomon, Military Relocation, Real Broker LLC, sell your home, Colorado Springs, Fort Collins, Denver",
+    "Mark Solomon is a Longmont REALTOR® with Real Broker, LLC and 20+ years of experience helping people sell their house or buy a home across the Colorado Front Range. Navy veteran and Parkes at Stonebridge resident.",
   openGraph: {
-    title: "Mark Solomon | Real Estate Expert | Colorado Front Range",
+    title: "Mark Solomon, REALTOR® | Longmont & Colorado Front Range Real Estate",
     description:
-      "Mark Solomon is a Real Estate Broker with over 20 years of experience serving the Colorado Front Range. Expect tactical strategy and relentless negotiation.",
+      "Longmont REALTOR® with Real Broker, LLC and 20+ years of experience. Sell your house or buy a home across the Colorado Front Range.",
+    url: "https://www.solomonhomeservices.com",
+    siteName: "Solomon Home Services",
     type: "website",
+    locale: "en_US",
+    images: [{ url: "/mark-solomon-headshot-640.jpg", width: 640, height: 661, alt: "Mark Solomon, REALTOR®" }],
   },
 };
 

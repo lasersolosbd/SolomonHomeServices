@@ -41,6 +41,7 @@ export default function Footer() {
           <p className="text-stone-500 text-sm leading-relaxed max-w-sm mb-6">
             Tactical precision. Tenacious negotiation. Over 20 years of real estate expertise — from Fort Collins to Colorado Springs and everywhere the mountains meet the plains.
           </p>
+          <p className="text-stone-400 text-sm mb-6">Based in Longmont, Colorado. Brokered by Real Broker, LLC.</p>
           
           {/* Contact Info */}
           <div className="flex flex-col gap-3">
@@ -61,7 +62,7 @@ export default function Footer() {
             Navigate
           </h4>
           <ul className="flex flex-col gap-3">
-            {[{ href: "/", label: "Home" }, { href: "/#strategy", label: "Strategy" }, { href: "/#about", label: "About Mark" }, { href: "/#contact", label: "Contact" }].map((link) => (
+            {[{ href: "/", label: "Home" }, { href: "/#strategy", label: "Strategy" }, { href: "/#about", label: "About Mark" }, { href: "/parkes-at-stonebridge", label: "Selling in the Parkes" }, { href: "/#contact", label: "Contact" }].map((link) => (
               <li key={link.href}>
                 <Link href={link.href} className="text-sm text-stone-400 hover:text-[#c9a84c] transition-colors duration-200">
                   {link.label}

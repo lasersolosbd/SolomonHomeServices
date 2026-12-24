@@ -1,6 +1,11 @@
-"use client";
 
 import { FileText, ChevronRight } from "lucide-react";
+
+export const metadata = {
+  title: "Terms of Service",
+  description: "Terms of Service for Solomon Home Services, including the text message and phone call program.",
+  alternates: { canonical: "/terms" },
+};
 
 export default function TermsOfService() {
   const lastUpdated = new Date().toLocaleDateString("en-US", {
@@ -187,6 +192,19 @@ export default function TermsOfService() {
             Message and data rates may apply depending on your wireless carrier
             plan. Solomon Home Services does not charge for SMS messages, but
             your carrier's standard messaging rates apply.
+          </p>
+          <h4 className="font-semibold text-slate-800 mt-4 mb-2">SMS Terms (carrier-required wording):</h4>
+          <p>
+            You can cancel the SMS service at any time. Just text "STOP" to (816) 853-5467. After you send the SMS message "STOP" to us, we will send you an SMS message to confirm that you have been unsubscribed. After this, you will no longer receive SMS messages from us. If you want to join again, just sign up as you did the first time and we will start sending SMS messages to you again.
+          </p>
+          <p className="mt-3">
+            If you are experiencing issues with the messaging program you can reply with the keyword HELP for more assistance, or you can get help directly at mark@solomonhomeservices.com.
+          </p>
+          <p className="mt-3">
+            As always, message and data rates may apply for any messages sent to you from us and to us from you. You will receive messages at a frequency that varies with your inquiry. If you have any questions about your text plan or data plan, it is best to contact your wireless provider.
+          </p>
+          <p className="mt-3">
+            If you have any questions regarding privacy, please read our privacy policy: <a href="/privacy" className="text-[#c9a84c] font-semibold hover:underline">www.solomonhomeservices.com/privacy</a>
           </p>
           <div className="mt-4 p-5 bg-[#1e3a2f]/8 border-l-4 border-[#c9a84c] rounded-r-lg">
             <p className="font-bold text-slate-800 mb-2 text-sm uppercase tracking-wide">
