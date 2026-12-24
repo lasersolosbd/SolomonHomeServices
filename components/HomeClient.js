@@ -561,7 +561,7 @@ function ContactSection() {
     address: "", city: "", state: "", zip: "",
     timeframe: "", movingTo: "", workingWithAgent: "",
     rentOrOwn: "", buyTimeframe: "", firstTimeBuyer: "", lastBought: "",
-    message: "", voiceConsent: false,
+    message: "", smsConsent: false, smsServiceConsent: false, voiceConsent: false,
   });
   
   const [submitted, setSubmitted] = useState(false);
@@ -810,10 +810,38 @@ function ContactSection() {
                     <textarea name="message" value={form.message} onChange={handleChange} rows={3} placeholder="Please tell me the best way I can be of assistance." className={`${inputClass("message")} resize-none`} />
                   </div>
 
-                  {/* No text message consent boxes: Solomon Home Services has no texting number or
-                      text program in GoHighLevel (checked Dec 23, 2026). If texting is ever set up, add
-                      GoHighLevel's two A2P boxes (help article 155000007237) before it goes live. */}
-                  {/* PHONE CALL CONSENT (optional) */}
+                  {/* Text consent: GoHighLevel A2P 10DLC wording (help article 155000007237). Both boxes start unchecked and are optional. */}
+                  {/* CHECKBOX 1: MARKETING TEXT CONSENT (optional) */}
+                  <div className="mb-3 p-4 rounded-xl border border-stone-200 bg-stone-50">
+                    <label className="flex items-start gap-3 cursor-pointer group">
+                      <div className="relative mt-0.5 shrink-0">
+                        <input type="checkbox" name="smsConsent" checked={form.smsConsent} onChange={handleChange} className="sr-only" />
+                        <div className={`w-5 h-5 rounded border-2 flex items-center justify-center transition-all duration-200 ${form.smsConsent ? "bg-[#0f172a] border-[#0f172a]" : "bg-white border-stone-300"}`}>
+                          {form.smsConsent && (<svg width="10" height="8" viewBox="0 0 10 8" fill="none"><path d="M1 4L3.5 6.5L9 1" stroke="white" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" /></svg>)}
+                        </div>
+                      </div>
+                      <span className="text-xs text-stone-600 leading-relaxed">
+                        I consent to receive marketing text messages, about special offers, discounts, and service updates, from Solomon Home Services at the phone number provided. Message frequency may vary. Message &amp; data rates may apply. Text HELP for assistance, reply STOP to opt out.
+                      </span>
+                    </label>
+                  </div>
+
+                  {/* CHECKBOX 2: NON-MARKETING TEXT CONSENT (optional) */}
+                  <div className="mb-3 p-4 rounded-xl border border-stone-200 bg-stone-50">
+                    <label className="flex items-start gap-3 cursor-pointer group">
+                      <div className="relative mt-0.5 shrink-0">
+                        <input type="checkbox" name="smsServiceConsent" checked={form.smsServiceConsent} onChange={handleChange} className="sr-only" />
+                        <div className={`w-5 h-5 rounded border-2 flex items-center justify-center transition-all duration-200 ${form.smsServiceConsent ? "bg-[#0f172a] border-[#0f172a]" : "bg-white border-stone-300"}`}>
+                          {form.smsServiceConsent && (<svg width="10" height="8" viewBox="0 0 10 8" fill="none"><path d="M1 4L3.5 6.5L9 1" stroke="white" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" /></svg>)}
+                        </div>
+                      </div>
+                      <span className="text-xs text-stone-600 leading-relaxed">
+                        I consent to receive non-marketing text messages from Solomon Home Services about my real estate inquiry, appointment scheduling, and house valuation follow-ups. Message frequency may vary, message &amp; data rates may apply. Text HELP for assistance, reply STOP to opt out.
+                      </span>
+                    </label>
+                  </div>
+
+                  {/* CHECKBOX 3: VOICE/AI CONSENT (optional) */}
                   <div className="mb-6 p-4 rounded-xl border border-stone-200 bg-stone-50">
                     <label className="flex items-start gap-3 cursor-pointer group">
                       <div className="relative mt-0.5 shrink-0">
