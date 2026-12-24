@@ -810,7 +810,7 @@ function ContactSection() {
                     <textarea name="message" value={form.message} onChange={handleChange} rows={3} placeholder="Please tell me the best way I can be of assistance." className={`${inputClass("message")} resize-none`} />
                   </div>
 
-                  {/* Text consent: GoHighLevel A2P 10DLC wording (help article 155000007237). Both boxes start unchecked and are optional. */}
+                  {/* Text consent: GoHighLevel A2P 10DLC wording (help article 155000007237, checked Dec 24, 2026), with Privacy and Terms links in the consent text. Both boxes start unchecked and are optional. Kept even without a texting number, because Mark may text people himself. */}
                   {/* CHECKBOX 1: MARKETING TEXT CONSENT (optional) */}
                   <div className="mb-3 p-4 rounded-xl border border-stone-200 bg-stone-50">
                     <label className="flex items-start gap-3 cursor-pointer group">
@@ -821,7 +821,7 @@ function ContactSection() {
                         </div>
                       </div>
                       <span className="text-xs text-stone-600 leading-relaxed">
-                        I consent to receive marketing text messages, about special offers, discounts, and service updates, from Solomon Home Services at the phone number provided. Message frequency may vary. Message &amp; data rates may apply. Text HELP for assistance, reply STOP to opt out.
+                        I consent to receive marketing text messages, about special offers, discounts, and service updates, from Solomon Home Services at the phone number provided. Message frequency may vary. Message &amp; data rates may apply. Text HELP for assistance, reply STOP to opt out. See our <a href="/privacy" target="_blank" rel="noopener noreferrer" className="underline text-[#0f172a] font-semibold">Privacy Policy</a> and <a href="/terms" target="_blank" rel="noopener noreferrer" className="underline text-[#0f172a] font-semibold">Terms</a>.
                       </span>
                     </label>
                   </div>
@@ -836,7 +836,7 @@ function ContactSection() {
                         </div>
                       </div>
                       <span className="text-xs text-stone-600 leading-relaxed">
-                        I consent to receive non-marketing text messages from Solomon Home Services about my real estate inquiry, appointment scheduling, and house valuation follow-ups. Message frequency may vary, message &amp; data rates may apply. Text HELP for assistance, reply STOP to opt out.
+                        I consent to receive non-marketing text messages from Solomon Home Services about my real estate inquiry, appointment scheduling, and house valuation follow-ups. Message frequency may vary, message &amp; data rates may apply. Text HELP for assistance, reply STOP to opt out. See our <a href="/privacy" target="_blank" rel="noopener noreferrer" className="underline text-[#0f172a] font-semibold">Privacy Policy</a> and <a href="/terms" target="_blank" rel="noopener noreferrer" className="underline text-[#0f172a] font-semibold">Terms</a>.
                       </span>
                     </label>
                   </div>
